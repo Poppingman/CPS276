@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Webpage</title>
+    <meta charset="UTF-8">
+    <!-- This is where the bootstrap cdn link goes -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <!-- This is where the content of the page goes -->
+
+
+
+<form>
+    <label for="firstname">First Name
+    <input type="text" size="70" id="firstname" name="firstname" class="form-control"   >
+    </label>
+
+    <label for="lastname">Last Name
+    <input type="text" size="70" id="lastname" name="lastname" class="form-control"   >
+    </label>
+
+<br><br>
+
+     <label for="address">Address
+    <input type="text" size="150" id="address" name="address" class="form-control"   >
+    </label>
+
+<br><br>
+
+ <label for="city">city
+    <input type="text" size="65" id="city" name="city" class="form-control"   >
+</label>
+
+
+<label for="state">State
+    <select for="state" id="state" class="form-control">
+        <option value="michigan">Michigan</option>
+        <option value="ohio">Ohio</option>
+        <option value="oregon">Oregon</option>
+        <option value="marryland">Marryland</option>
+        <option value="missouri">Missouri</option>
+    </select>
+</label>
+
+ <label for="zip">Zip
+    <input type="text" size="65" id="zip" name="zip" class="form-control"   >
+</label>
+
+<br><br>
+
+ <label for="phone">Phone
+    <input type="text" size="65" id="phone" name="phone" class="form-control"   >
+</label>
+
+ <label for="email">Email
+    <input type="text" size="65" id="email" name="email" class="form-control"   >
+
+</label>
+
+<br><br>
+<p>Perferred method of contact</p>
+
+<button>Phone</button><button>Email</button>
+
+
+
+
+
+<br><br>
+    <input type="submit" value="Submit" class="btn btn-primary">
+</form>
+    
+
+
+
+
+</body>
+</html>
