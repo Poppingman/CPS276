@@ -1,0 +1,5 @@
+CREATE TABLE files (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    fileName VARCHAR(255),
+    filePath VARCHAR(255)
+);
