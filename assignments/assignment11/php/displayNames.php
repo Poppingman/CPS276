@@ -5,7 +5,7 @@ require_once "../classes/Pdo_methods.php";
 
 $pdo = new pdoMethods();
 
-$sql = "select * from names order by name";
+$sql = "select name from names order by name";
 
 
 
